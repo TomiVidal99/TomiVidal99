@@ -11,12 +11,4 @@ I bridge the gap between low-level hardware and modern software—designing mult
 
 ---
 
-### 📊 GitHub Activity & Contributions
-
-![Tomás's GitHub Stats](https://github-readme-stats.vercel.app/api?username=TomiVidal99&show_icons=true&theme=transparent&include_all_commits=true&count_private=true)
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=TomiVidal99&theme=transparent)](https://git.io/streak-stats)
-
----
-
 📫 **Reach me at:** [vidal.tomas@alu.ing.unlp.edu.ar](mailto:vidal.tomas@alu.ing.unlp.edu.ar) • [LinkedIn](https://www.linkedin.com/in/tom%C3%A1s-vidal-b7a988221/)
