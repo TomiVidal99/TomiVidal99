@@ -1,3 +1,1 @@
-Hi! I’m @TomiVidal99 👋🏻👋🏻. I'm an electronics engineering student, I've been coding for over 10 years
-
-📬You can contact me through **tomividal9@gmail.com** 📧
+\# Hi there, I'm Tomás Vidal 👋 ⚡ \*\*Embedded Systems &amp; Firmware Engineer | Electronics Engineering Student (+90% at UNLP)\*\* I specialize in bare-metal and RTOS firmware development (C/C++), hardware/PCB design, and real-time communication protocols for electric vehicles, aviation, and industrial IoT. --- ### 🛠️ Technical Stack
