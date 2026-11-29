@@ -13,9 +13,9 @@ I bridge the gap between low-level hardware and modern software—designing mult
 
 ### 📊 GitHub Activity & Contributions
 
-![Tomás's GitHub Stats](https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=transparent&include_all_commits=true&count_private=true)
+![Tomás's GitHub Stats](https://github-readme-stats.vercel.app/api?username=TomiVidal99&show_icons=true&theme=transparent&include_all_commits=true&count_private=true)
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=TU_USUARIO&theme=transparent)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=TomiVidal99&theme=transparent)](https://git.io/streak-stats)
 
 ---
 
